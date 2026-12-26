@@ -1,0 +1,327 @@
+[
+  {
+    "repo": "hlwtl/qqcytq",
+    "claim": "QQ综合工具箱批量加群/加好友",
+    "url": "https://github.com/hlwtl/qqcytq",
+    "started": "2026-12-26T02:38:18Z",
+    "github": {
+      "full_name": "hlwtl/qqcytq",
+      "description": "QQ综合工具箱 集合了几十项 功能 基本把所需功能集合为了一体，历时2年开发完善完成，现已全面成熟 自动同意群/好友等功能 群发功能 好友/群操作功能 触发关键词回复功能 同步转发功能 监控新人进/退群功能 可设置自动发邮件 群员增减提示功能 自动聊天养号功能 点赞等杂项功能 导出群/好友/进群成员等功能 批量加群/加好友功能 自动换群功能 群引流功能 激活码进群功能 群a拉至群b换群功能 图片加水印，群成员有效期提醒等等几十项功能",
+      "stargazers_count": 36,
+      "pushed_at": "2024-07-13T10:49:51Z",
+      "archived": false,
+      "license": null,
+      "default_branch": "main",
+      "language": null,
+      "spdx": null
+    },
+    "clone_rc": 0,
+    "clone_log": "\n[stderr]\nCloning into '/tmp/qqgrp_probe_B/qqcytq'...\n",
+    "file_count": 2,
+    "files_sample": [
+      "README.md",
+      "介绍"
+    ],
+    "readme": "README.md",
+    "readme_head": "微信:Nice66a\n\n功能：新增在功能标签页上右击，可翻页功能\n\n\n1.自动功能：\n\n\n  1.1 自动同意好友请求，同意后可自动发文本、图片、语音、闪照，并统计同意好友请求数量\n\n  \n  1.2 自动同意进群请求，并统计通过请求数量\n  \n  1.3 自动同意别人邀请你进群，并统计进群数量\n  \n  1.4 软件到期提醒，可以自定义软件到期前几天发提醒消息给主人QQ\n  \n  1.5 新增同意好友请求后拉对方进群\n  \n  1.6 新增“在线心跳”功能，用于检测QQ是否掉线或异常等情况，在指定时间给心跳指定QQ发送心跳文本\n\n  \n\n\n  \n2.群发功能：\n\n\n  2.1 可以群发文本、图片、语音、闪照、卡片(json)，支持插入变量（昵称、备注、日期、时间、表情），群发可自定义间隔时间，可以自定义群发多少人数等待多少分钟等\n  \n  \n  2.2 可以立即群发，可以定时群发，可以循环群发\n \n  \n  2.3 可以发好友、群、群成员，发群如果是群主或管理员的支持 @全体成员\n \n  \n  2.4 新增可以将文本转为图片发送功能\n  \n  \n  2.5 群发功能重写，支持添加多个群发任务，轮流执行，可多号多任务执行\n\n\n\n  \n3.好友/群操作\n \n  \n  3.1 批量开启/关闭全员禁言，需要是管理员或群主\n \n  \n  3.2 批量设置群成员名片，支持引入变量（[昵称]-[性别]-[年龄]-[地区]）\n  \n  \n  3.3 批量修改群资料(群名可以加序号，群介绍)\n \n  \n  3.4 批量退出群聊，批量删除好友，批量踢出群成员（支持拒绝再次加群）\n  \n  \n  3.5 新增批量拉人进群功能，可以一次拉多个好友进群\n \n  \n  3.6 新增可以设置自动修改进群成员群名片\n\n\n\n  \n4.护群功能\n  \n  \n  4.1 一键开关护群，支持批量读入需要护群的群号\n  \n  \n  4.2 支持白名单（在白名单的不受护群规则限制），支持黑名单（在黑名单的不管发的什么内容都触发护群规则）\n \n  \n  4.3 自动撤回违规内容\n  \n  \n  4.4 护群关键词，一行一个，支持多个关键词\n  \n  \n  4.5 护群规则15种，自己软件上看，这里就不列举了\n \n  \n  4.6 可设置主人QQ远程管理Q群，群内用主人QQ发“主人菜单”，或者私聊机器人发“主人菜单”即可获取远程功能\n \n  \n  4.7 新增“禁止黑名单用户进群”功能\n\n  \n\n\n5.关键词回复\n  \n  \n  5.1 支持话术分类，可设置多套回复话术\n \n  \n  5.2 支持自动切换话术（陪聊行业专用）\n \n  \n  5.3 回复内容和类型支持批量修改\n  \n  \n  5.4 回复内容支持导入导出\n \n  \n  5.5 支持白名单，在白名单的群或好友不回复\n  \n  \n  5.6 好友和群关键词回复分开设置，并支持精准匹配或者模糊匹配\n  \n  \n  5.7 新增支持文字转为图片发送，发送内容新增图片、闪照、语音、文件\n\n  \n  5.8 新增一个关键词可以对应多条回复内容，以“|”分割，软件随机取回复内容\n  \n  \n  5.9 新增可以引入变量，如[时间]、[表情]、[随机汉字]、[随机字母]\n \n  \n  5.10 新增可以回复json卡片引流\n \n  \n  5.11 新增一键批量修改选中的群发内容\n\n\n\n  \n6.同步转发\n\n\n  6.1 支持好友消息转发到好友或群，支持显示消息来源\n \n  \n  6.2 支持群消息转发到好友或群，支持显示消息来源\n \n  \n  6.3 支持群成员消息转发到好友或群，支持显示消息来源\n \n  \n  6.4 支持所有好友消息转发到好友或群，支持显示消息来源\n  \n  \n  6.5 支持所有群消息转发到好友或群，支持显示消息来源\n \n  \n  6.6 转发到的目标可以设置多个\n\n  \n  6.7 支持不转发指定关键词\n \n  \n  6.8 支持生成日志，可以设置多个转发任务\n  \n  \n  6.9 新增支持多个号同时添加转发任务\n\n  \n\n7.监控新人进群\n  \n  \n  7.1 支持监控指定群或监控所有群\n  \n  \n  7.2 自动统计监控到的信息（时间、群号、群名称、新人QQ、进群类型）\n  \n  \n  7.3 支持群发监控到的群成员（对方退群或群内设置不允许私聊群成员的会发送失败）\n \n  \n  7.4 支持自动私聊新成员（刚监控到就私聊，群内设置不允许私聊群成员的会发送失败）\n  \n  \n  7.5 支持设置多条私聊群成员的内容，软件随机取\n  \n  \n  7.6 新增监控新人发邮件，支持添加多个发件箱\n\n\n\n\n8.群员增减提示\n  \n  \n 8.1 支持监控指定群或监控所有群\n \n  \n  8.2 新人进群欢迎，可@新人 \n \n  \n  8.3 可以不同群设置不同欢迎语模版\n\n  \n  8.4 群成员自己退出提示\n \n  8.5 群成员被踢提示\n \n  \n  8.6 新增欢迎新人可以发图片\n \n  \n  8.7 新增新人进群禁言，群成员拉几个人后解禁\n\n\n\n9.自动聊天养号养群（大更新）\n \n  \n  9.1 五个机器人接口，可随意切换\n \n  \n  9.2 支持好友自动聊天，群内自动聊天（可设置群内@机器人才回复，可设置回复时@对方）\n  \n  \n  9.3 支持不发指定好友或群\n  \n  \n  9.4 支持只发指定好友或群\n  \n  \n  9.5 支持远程控制软件，软件上设置主人QQ，用主人QQ在给机器人发送“主人菜单”即可获取远程功能\n \n  \n  9.6 群成员或者好友可以发送“功能菜单”获取对应机器人功能介绍\n\n  \n  9.7 【红枫林机器人】功能：二维码生成、精神小伙语录、看竖版美图、看横版美图、看网图接口(1-12)、舔狗日记、土味情话、网易云热评、心灵毒鸡汤、一言、情话污话、随机诗词、上传图片到图床、网址缩短、万能翻译、二维码解码\n \n  \n  9.8 【青云客机器人】功能：聊天、歌词、天气、翻译、IP查询、笑话 、计算、手机号归属地查询、成语查询、五笔/拼音查询等\n \n  \n  9.9 【茉莉机器人】功能：聊天、天气、查IP、查QQ、查身份证、查手机号、成语接龙、笑话、解签\n \n  \n  9.10【Smile机器人】功能：聊天\n  \n  \n  9.11【智娃机器人】功能：聊天好用、天气、问答、百科、时间、日期、中英互译、诗词、计算、笑话、故事等\n \n  \n  \n  9.12 “主人菜单”新增“登录X号QQ”，用于远程登录掉线的QQ\n\n\n10.杂项操作\n \n  \n  10.1 好友批量点赞，最多一个好友可点赞50次\n  \n  \n  10.2 整点报时，可在设置的时间给好友和群发送指定内容\n \n  \n  10.3 新增点赞失败50次停止点赞\n\n\n\n11.导出\n  \n  \n  11.1 支持导出好友、群、群成员、监控到新进群的人\n  \n  \n  11.2 支持导出表格或txt，可选导出所有或只导出勾选中的（txt支持，表格不支持只导出勾选中的）\n\n\n\n\n12.批量加群\n  \n  \n  12.1 支持批量导入群号，自动记录添加位置，下次打开软件接着加",
+    "readme_join_hits": [
+      "3.4 批量退出群聊，批量删除好友，批量踢出群成员（支持拒绝再次加群）",
+      "12.批量加群",
+      "12.3 支持自定义加群间隔"
+    ],
+    "manifests": [],
+    "scanned_text_files": 2,
+    "keyword_hits": {
+      "README.md": [
+        "加群",
+        "批量"
+      ]
+    },
+    "keyword_file_total": 1,
+    "trials": {},
+    "status": "cloned_and_probed"
+  },
+  {
+    "repo": "596008520/QQAutoExec",
+    "claim": "jionQQGroupTask.py 关键词+地区自动加群",
+    "url": "https://github.com/596008520/QQAutoExec",
+    "started": "2026-12-26T02:38:19Z",
+    "github": {
+      "full_name": "596008520/QQAutoExec",
+      "description": "windows上QQ自动轮发消息，自动加群等",
+      "stargazers_count": 11,
+      "pushed_at": "2019-07-17T10:15:00Z",
+      "archived": false,
+      "license": null,
+      "default_branch": "master",
+      "language": "Python",
+      "spdx": null
+    },
+    "clone_rc": 0,
+    "clone_log": "\n[stderr]\nCloning into '/tmp/qqgrp_probe_B/QQAutoExec'...\n",
+    "file_count": 16,
+    "files_sample": [
+      "README.md",
+      "__pycache__/config.cpython-37.pyc",
+      "config.py",
+      "jionQQGroupTask.py",
+      "log.txt",
+      "public/__pycache__/allPublic.cpython-37.pyc",
+      "public/__pycache__/keybordAndMouse.cpython-37.pyc",
+      "public/__pycache__/qqGroupMsg.cpython-37.pyc",
+      "public/__pycache__/qqJoinGroup.cpython-37.pyc",
+      "public/__pycache__/qqPublic.cpython-37.pyc",
+      "public/allPublic.py",
+      "public/keybordAndMouse.py",
+      "public/qqGroupMsg.py",
+      "public/qqJoinGroup.py",
+      "public/qqPublic.py",
+      "sendQQGroupMsgTask.py"
+    ],
+    "readme": "README.md",
+    "readme_head": "# QQAutoExec-基于python\nwindows上QQ自动轮发消息，自动加群等\n\n# 介绍\n在windows系统上，自动给QQ好友，QQ群，发送消息，自动加群\n\n# 启动命令\n+ `python ./sendQQGroupMsgTask.py` 群发消息\n+ `python ./jionQQGroupTask.py` 自动加群\n\n# 部分真实执行日志\n```\n2019-06-19 14:53:01 21 青白江网约拼车群 我肥来啦~~\n\n2019-06-19 14:53:11 22 石岩附近交友群 我肥来啦~~\n\n2019-06-19 14:53:21 23 无锡市中心酒吧群 我肥来啦~~\n\n2019-06-19 14:53:31 24 小姐姐姐 我肥来啦~~\n\n2019-06-19 14:53:40 25 心爱心理杭州情感婚姻 我肥来啦~~\n\n2019-06-19 14:53:50 26 郑州单身相亲大河群 我肥来啦~~\n\n```\n\n# 群发消息-功能详细说明\n+ 可以设置多个QQ号码，自动切换登录的QQ账号\n+ 群发，发好友，可以设置时间间隔\n+ 可以设置多个消息，发送完毕后，安装设定的时间，发送下一个消息\n\n\n# 自动加群-功能详细说明\n+ 可以设置多个QQ号码，自动切换登录的QQ账号\n+ 可以设置多个要加的群的关键字\n+ 可以设置要加的群的地区\n\n# 运行环境\n+ windows上需要安装python\n\n# 支持二次开发\n+ 部分文件因为涉及技术核心，已被作者删除，请见谅\n\n# 作者QQ：1342088190\n\n\n\n",
+    "readme_join_hits": [
+      "windows上QQ自动轮发消息，自动加群等",
+      "在windows系统上，自动给QQ好友，QQ群，发送消息，自动加群",
+      "+ `python ./jionQQGroupTask.py` 自动加群",
+      "# 自动加群-功能详细说明"
+    ],
+    "manifests": [],
+    "scanned_text_files": 16,
+    "keyword_hits": {
+      "log.txt": [
+        "加群"
+      ],
+      "README.md": [
+        "加群"
+      ],
+      "jionQQGroupTask.py": [
+        "joinGroup",
+        "加群",
+        "批量",
+        "搜群"
+      ],
+      "sendQQGroupMsgTask.py": [
+        "joinGroup"
+      ],
+      "public/__pycache__/qqJoinGroup.cpython-37.pyc": [
+        "joinGroup"
+      ]
+    },
+    "keyword_file_total": 5,
+    "trials": {},
+    "status": "cloned_and_probed"
+  },
+  {
+    "repo": "caspartse/QQ-Groups-Spider",
+    "claim": "QQ群爬虫",
+    "url": "https://github.com/caspartse/QQ-Groups-Spider",
+    "started": "2026-12-26T02:38:20Z",
+    "github": {
+      "full_name": "caspartse/QQ-Groups-Spider",
+      "description": "QQ Groups Spider（QQ 群爬虫）",
+      "stargazers_count": 867,
+      "pushed_at": "2017-12-31T11:52:33Z",
+      "archived": true,
+      "license": {
+        "key": "mit",
+        "name": "MIT License",
+        "spdx_id": "MIT",
+        "url": "https://api.github.com/licenses/mit",
+        "node_id": "MDc6TGljZW5zZTEz"
+      },
+      "default_branch": "master",
+      "language": "CSS",
+      "spdx": "MIT"
+    },
+    "clone_rc": 0,
+    "clone_log": "\n[stderr]\nCloning into '/tmp/qqgrp_probe_B/QQ-Groups-Spider'...\n",
+    "file_count": 690,
+    "files_sample": [
+      "LICENSE",
+      "README.md",
+      "app.py",
+      "old_versions/0.2.0.tar.gz",
+      "screenshots/screenshot_01.png",
+      "screenshots/screenshot_02.png",
+      "static/css/font-awesome-4.7.0/HELP-US-OUT.txt",
+      "static/css/font-awesome-4.7.0/css/font-awesome.css",
+      "static/css/font-awesome-4.7.0/css/font-awesome.min.css",
+      "static/css/font-awesome-4.7.0/fonts/FontAwesome.otf",
+      "static/css/font-awesome-4.7.0/fonts/fontawesome-webfont.eot",
+      "static/css/font-awesome-4.7.0/fonts/fontawesome-webfont.svg",
+      "static/css/font-awesome-4.7.0/fonts/fontawesome-webfont.ttf",
+      "static/css/font-awesome-4.7.0/fonts/fontawesome-webfont.woff",
+      "static/css/font-awesome-4.7.0/fonts/fontawesome-webfont.woff2",
+      "static/css/font-awesome-4.7.0/less/animated.less",
+      "static/css/font-awesome-4.7.0/less/bordered-pulled.less",
+      "static/css/font-awesome-4.7.0/less/core.less",
+      "static/css/font-awesome-4.7.0/less/fixed-width.less",
+      "static/css/font-awesome-4.7.0/less/font-awesome.less",
+      "static/css/font-awesome-4.7.0/less/icons.less",
+      "static/css/font-awesome-4.7.0/less/larger.less",
+      "static/css/font-awesome-4.7.0/less/list.less",
+      "static/css/font-awesome-4.7.0/less/mixins.less",
+      "static/css/font-awesome-4.7.0/less/path.less",
+      "static/css/font-awesome-4.7.0/less/rotated-flipped.less",
+      "static/css/font-awesome-4.7.0/less/screen-reader.less",
+      "static/css/font-awesome-4.7.0/less/stacked.less",
+      "static/css/font-awesome-4.7.0/less/variables.less",
+      "static/css/font-awesome-4.7.0/scss/_animated.scss",
+      "static/css/font-awesome-4.7.0/scss/_bordered-pulled.scss",
+      "static/css/font-awesome-4.7.0/scss/_core.scss",
+      "static/css/font-awesome-4.7.0/scss/_fixed-width.scss",
+      "static/css/font-awesome-4.7.0/scss/_icons.scss",
+      "static/css/font-awesome-4.7.0/scss/_larger.scss",
+      "static/css/font-awesome-4.7.0/scss/_list.scss",
+      "static/css/font-awesome-4.7.0/scss/_mixins.scss",
+      "static/css/font-awesome-4.7.0/scss/_path.scss",
+      "static/css/font-awesome-4.7.0/scss/_rotated-flipped.scss",
+      "static/css/font-awesome-4.7.0/scss/_screen-reader.scss",
+      "static/css/font-awesome-4.7.0/scss/_stacked.scss",
+      "static/css/font-awesome-4.7.0/scss/_variables.scss",
+      "static/css/font-awesome-4.7.0/scss/font-awesome.scss",
+      "static/favicon.ico",
+      "static/img/ajax-loader.gif",
+      "static/img/forkme_right_green_007200.png",
+      "static/img/progress.gif",
+      "static/js/jquery.min.js",
+      "vendor/__init__.py",
+      "vendor/bottle.py",
+      "vendor/bottle.pyc",
+      "vendor/certifi/__init__.py",
+      "vendor/certifi/__init__.pyc",
+      "vendor/certifi/__main__.py",
+      "vendor/certifi/__main__.pyc",
+      "vendor/certifi/cacert.pem",
+      "vendor/certifi/core.py",
+      "vendor/certifi/core.pyc",
+      "vendor/certifi/old_root.pem",
+      "vendor/certifi/weak.pem",
+      "vendor/chardet/__init__.py",
+      "vendor/chardet/__init__.pyc",
+      "vendor/chardet/big5freq.py",
+      "vendor/chardet/big5freq.pyc",
+      "vendor/chardet/big5prober.py",
+      "vendor/chardet/big5prober.pyc",
+      "vendor/chardet/chardistribution.py",
+      "vendor/chardet/chardistribution.pyc",
+      "vendor/chardet/charsetgroupprober.py",
+      "vendor/chardet/charsetgroupprober.pyc",
+      "vendor/chardet/charsetprober.py",
+      "vendor/chardet/charsetprober.pyc",
+      "vendor/chardet/cli/__init__.py",
+      "vendor/chardet/cli/__init__.pyc",
+      "vendor/chardet/cli/chardetect.py",
+      "vendor/chardet/cli/chardetect.pyc",
+      "vendor/chardet/codingstatemachine.py",
+      "vendor/chardet/codingstatemachine.pyc",
+      "vendor/chardet/compat.py",
+      "vendor/chardet/compat.pyc"
+    ],
+    "readme": "README.md",
+    "readme_head": "# QQ-Groups-Spider (v0.3.0)\n\nQQ Groups Spider（QQ 群爬虫）\n\n批量抓取 QQ 群信息，包括群名称、群号、群人数、群主、地域、分类、标签、群简介等内容，返回 XLS / CSV / JSON 结果文件。\n\n\n## 代码说明\n\n### 测试环境\n\n* BunsenLabs GNU/Linux 8.9 (Hydrogen)\n* Windows XP Service Pack 3 (on VirtualBox)\n* Python (2.7)\n\n### 第三方库支持\n\n* [bottle](http://bottlepy.org/)\n* [requests](http://python-requests.org)\n* [simplejson](https://github.com/simplejson/simplejson)\n* [pyexcel-xls](https://github.com/pyexcel/pyexcel-xls)\n* [unicodecsv](https://github.com/jdunck/python-unicodecsv)\n\n### 本地运行\n\n``` $ python app.py```\n\n### SAE 上运行\n\n按照 [https://www.sinacloud.com/doc/sae/python/tutorial.html#bottle](https://www.sinacloud.com/doc/sae/python/tutorial.html#bottle) 说明配置即可。\n\n\n## Demo\n\n### 在线演示\n\n[http://kagent.applinzi.com/qqun](http://kagent.applinzi.com/qqun)\n\n### 截图示例\n\n![](https://raw.githubusercontent.com/caspartse/QQ-Groups-Spider/master/screenshots/screenshot_01.png)\n\n![](https://raw.githubusercontent.com/caspartse/QQ-Groups-Spider/master/screenshots/screenshot_02.png)\n\n\n## 致谢\n\n@小木哥1\n\n\n## 更新日志\n\n* 2017-12-31  v0.3.0 支持多个关键词（返回 zip 压缩包）；页面优化；（暂时）移除 XlsxWriter 模块。\n* 2017-07-27  v0.2.0 更换新接口；优化模板页面；增加群上限、地域、分类、标签等字段；新增导出 JSON 格式。\n* 2016-02-19  v0.1.2 更新二维码验证参数。\n* 2016-08-19  v0.1.1 改善代码逻辑；加入 XlsxWriter 模块；增加本地运行支持。\n* 2016-07-23  v0.1.0 初始化。\n",
+    "readme_join_hits": [
+      "* 2017-07-27  v0.2.0 更换新接口；优化模板页面；增加群上限、地域、分类、标签等字段；新增导出 JSON 格式。"
+    ],
+    "manifests": [],
+    "scanned_text_files": 681,
+    "keyword_hits": {
+      "README.md": [
+        "加群",
+        "批量"
+      ],
+      "vendor/idna/intranges.py": [
+        "answer"
+      ],
+      "vendor/idna/intranges.pyc": [
+        "answer"
+      ],
+      "vendor/chardet/codingstatemachine.pyc": [
+        "answer"
+      ],
+      "vendor/chardet/chardistribution.py": [
+        "answer"
+      ],
+      "vendor/chardet/hebrewprober.py": [
+        "answer"
+      ],
+      "vendor/chardet/codingstatemachine.py": [
+        "answer"
+      ]
+    },
+    "keyword_file_total": 7,
+    "trials": {},
+    "status": "cloned_and_probed"
+  },
+  {
+    "repo": "xZhongjie/astrbot_plugin_group_join_audit",
+    "claim": "LLM自动审核入群问题(对照:管理员侧)",
+    "url": "https://github.com/xZhongjie/astrbot_plugin_group_join_audit",
+    "started": "2026-12-26T02:38:22Z",
+    "github": {
+      "full_name": "xZhongjie/astrbot_plugin_group_join_audit",
+      "description": "使用 AstrBot LLM 自动审核 QQ 入群申请，群内指令配置问题与参考答案",
+      "stargazers_count": 0,
+      "pushed_at": "2026-11-09T04:35:35Z",
+      "archived": false,
+      "license": {
+        "key": "mit",
+        "name": "MIT License",
+        "spdx_id": "MIT",
+        "url": "https://api.github.com/licenses/mit",
+        "node_id": "MDc6TGljZW5zZTEz"
+      },
+      "default_branch": "main",
+      "language": "Python",
+      "spdx": "MIT"
+    },
+    "clone_rc": 0,
+    "clone_log": "\n[stderr]\nCloning into '/tmp/qqgrp_probe_B/astrbot_plugin_group_join_audit'...\n",
+    "file_count": 8,
+    "files_sample": [
+      ".gitattributes",
+      ".gitignore",
+      "LICENSE",
+      "README.md",
+      "_conf_schema.json",
+      "main.py",
+      "metadata.yaml",
+      "requirements.txt"
+    ],
+    "readme": "README.md",
+    "readme_head": "# 入群审核 · astrbot_plugin_group_join_audit\n\n用 AstrBot 当前聊天模型自动审核 QQ 入群申请。\n\n## 用法\n\n群主 / 管理员在群里依次发送：\n\n```text\n/设置入群审核\n/问题 你最喜欢的一本书是什么？\n/参考答案 小王子        ← 可选，不设置就完全由 LLM 判断\n```\n\n之后有人申请加群时，插件会把申请人的**验证信息**交给 LLM：\n\n- 设置了参考答案：判断验证信息是否和参考答案意思接近（不要求逐字相同）\n- 没有参考答案：根据问题判断回答是否相关、认真、像正常人类申请\n- 自动调用协议端 `set_group_add_request` 同意 / 拒绝\n\n其他指令：\n\n```text\n/入群审核状态      查看当前问题、参考答案、模型\n/关闭入群审核      关闭本群自动审核\n/参考答案 清除     清除参考答案\n/拒绝回复 请正确回答入群问题   设置拒绝时展示给申请人的提示\n/拒绝回复 清除     恢复使用 LLM 给出的拒绝理由\n/入群审核诊断      查看版本、平台、群配置、模型和配置文件路径\n```\n\n拒绝申请时：如果设置了 `/拒绝回复`，就使用这句固定提示；没设置则使用 LLM 给出的理由。\n\n## 安装\n\n```bash\ncd AstrBot/data/plugins\ngit clone https://github.com/xZhongjie/astrbot_plugin_group_join_audit.git\n```\n\n重启 AstrBot，或在 WebUI 重载插件。\n\n## 说明\n\n- 只支持 OneBot v11（aiocqhttp / NapCat / Lagrange）。\n- 机器人必须是群主或管理员，才能自动同意 / 拒绝。\n- 审核结果只写日志，不会在群里刷屏；需要人工复核时直接看 QQ 的入群申请列表。\n- LLM 超时 / 返回格式异常时，插件不会自动同意或拒绝，保留给管理员人工处理。\n- 日志统一带 `[入群审核]` 前缀：启动、收到申请、配置状态、模型调用、协议端调用都会打印，排查时搜这个前缀即可。\n- 配置里的 `provider_id` 可以指定审核用的模型，留空使用当前会话模型；建议选小模型。\n\n## 配置\n\n| 配置项 | 默认值 | 说明 |\n| --- | --- | --- |\n| `provider_id` | 空 | 审核使用的聊天模型，留空用当前会话模型 |\n| `review_timeout` | `30` | LLM 超时秒数 |\n\n## License\n\n[MIT](LICENSE)\n",
+    "readme_join_hits": [
+      "# 入群审核 · astrbot_plugin_group_join_audit",
+      "之后有人申请加群时，插件会把申请人的**验证信息**交给 LLM：",
+      "/拒绝回复 请正确回答入群问题   设置拒绝时展示给申请人的提示",
+      "git clone https://github.com/xZhongjie/astrbot_plugin_group_join_audit.git"
+    ],
+    "manifests": [
+      "requirements.txt"
+    ],
+    "manifest_requirements.txt": "aiohttp>=3.8\n",
+    "scanned_text_files": 8,
+    "keyword_hits": {
+      "README.md": [
+        "set_group_add_request",
+        "入群问题",
+        "加群"
+      ],
+      "main.py": [
+        "answer",
+        "set_group_add_request",
+        "入群问题",
+        "批量"
+      ]
+    },
+    "keyword_file_total": 2,
+    "trials": {
+      "pip_install_dry": {
+        "rc": 0,
+        "out": "ing aiosignal-1.4.0-py3-none-any.whl.metadata (3.7 kB)\nCollecting attrs>=17.3.0 (from aiohttp>=3.8->-r requirements.txt (line 1))\n  Downloading attrs-26.1.0-py3-none-any.whl.metadata (8.8 kB)\nCollecting frozenlist>=1.1.1 (from aiohttp>=3.8->-r requirements.txt (line 1))\n  Downloading frozenlist-1.8.0-cp312-cp312-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (20 kB)\nCollecting multidict<8.0,>=4.5 (from aiohttp>=3.8->-r requirements.txt (line 1))\n  Downloading multidict-7.3.0-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (6.1 kB)\nCollecting propcache>=0.2.0 (from aiohttp>=3.8->-r requirements.txt (line 1))\n  Downloading propcache-0.5.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (25 kB)\nCollecting typing_extensions>=4.4 (from aiohttp>=3.8->-r requirements.txt (line 1))\n  Downloading typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)\nCollecting yarl<2.0,>=1.25.1 (from aiohttp>=3.8->-r requirements.txt (line 1))\n  Downloading yarl-1.25.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (111 kB)\nCollecting idna>=2.0 (from yarl<2.0,>=1.25.1->aiohttp>=3.8->-r requirements.txt (line 1))\n  Downloading idna-3.22-py3-none-any.whl.metadata (7.2 kB)\nWould install aiohappyeyeballs-2.7.1 aiohttp-3.14.5 aiosignal-1.4.0 attrs-26.1.0 frozenlist-1.8.0 idna-3.22 multidict-7.3.0 propcache-0.5.4 typing_extensions-4.16.0 yarl-1.25.1\n"
+      }
+    },
+    "status": "cloned_and_probed"
+  }
+]

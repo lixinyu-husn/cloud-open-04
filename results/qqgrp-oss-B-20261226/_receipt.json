@@ -1,0 +1,28 @@
+{
+  "id": "qqgrp-oss-B-20261226",
+  "status": "ok",
+  "started_at": "2026-12-26T02:38:18+00:00",
+  "finished_at": "2026-12-26T02:38:26+00:00",
+  "duration_sec": 8.22,
+  "runner": "github-actions",
+  "runner_os": "posix",
+  "payload": {
+    "type": "python",
+    "keys": [
+      "entry",
+      "files"
+    ]
+  },
+  "files": [
+    {
+      "path": "oss_probe_B.json",
+      "bytes": 25399
+    },
+    {
+      "path": "oss_probe_B.py",
+      "bytes": 5941
+    }
+  ],
+  "stdout_tail": "PROBING hlwtl/qqcytq\nPROBING 596008520/QQAutoExec\nPROBING caspartse/QQ-Groups-Spider\nPROBING xZhongjie/astrbot_plugin_group_join_audit\nDONE 4 -> /home/runner/work/cloud-open-04/cloud-open-04/results/qqgrp-oss-B-20261226/oss_probe_B.json\n",
+  "exit_code": 0
+}
