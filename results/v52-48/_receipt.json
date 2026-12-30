@@ -1,0 +1,23 @@
+{
+  "id": "v52-48",
+  "status": "failed",
+  "started_at": "2026-12-30T03:32:31+00:00",
+  "finished_at": "2026-12-30T03:32:31+00:00",
+  "duration_sec": 0.05,
+  "runner": "github-actions",
+  "runner_os": "posix",
+  "payload": {
+    "type": "python",
+    "keys": [
+      "code"
+    ]
+  },
+  "files": [
+    {
+      "path": "job.py",
+      "bytes": 10956
+    }
+  ],
+  "stdout_tail": "\n[stderr]\nTraceback (most recent call last):\n  File \"/home/runner/work/cloud-open-04/cloud-open-04/results/v52-48/job.py\", line 199, in <module>\n    SPEC = {\"domain\": \"software_opensuse\", \"category\": \"software\", \"base\": \"https://software.opensuse.org/search?baseproject=ALL&q={q}\", \"kind\": \"html_regex\", \"path\": \"\", \"regex\": \"/package/show\\\\?package=([A-Za-z0-9_.+-]+)\", \"fields\": {}, \"queries\": [\"ai\", \"python\"], \"pages\": 1, \"cloud\": true, \"bot\": false, \"prefix\": \"https://software.opensuse.org/package/\", \"opts\": {}, \"note\": \"v51 403，云端重试\"}\n                                                                                                                                                                                                                                                                                                  ^^^^\nNameError: name 'true' is not defined. Did you mean: 'True'?\n",
+  "exit_code": 1
+}
