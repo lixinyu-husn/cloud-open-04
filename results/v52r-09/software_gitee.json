@@ -1,0 +1,1 @@
+{"lane": 9, "domain": "software_gitee", "category": "software", "url": "https://gitee.com/api/v5/search/repositories?q=go&per_page=50&page=1", "count": 0, "error": "The read operation timed out", "errors": ["The read operation timed out", "The read operation timed out", "The read operation timed out", "The read operation timed out"], "items": []}
