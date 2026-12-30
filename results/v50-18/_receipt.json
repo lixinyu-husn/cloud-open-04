@@ -1,0 +1,27 @@
+{
+  "id": "v50-18",
+  "status": "ok",
+  "started_at": "2026-12-30T01:52:14+00:00",
+  "finished_at": "2026-12-30T01:52:17+00:00",
+  "duration_sec": 2.32,
+  "runner": "github-actions",
+  "runner_os": "posix",
+  "payload": {
+    "type": "python",
+    "keys": [
+      "code"
+    ]
+  },
+  "files": [
+    {
+      "path": "BLINDSPOT_SHARD.json",
+      "bytes": 34437
+    },
+    {
+      "path": "job.py",
+      "bytes": 1191
+    }
+  ],
+  "stdout_tail": "",
+  "exit_code": 0
+}
