@@ -1,0 +1,21 @@
+{
+  "key_id": "K22",
+  "generation": 1,
+  "salt": "38cf74e6cfd87f0598faf012c02bbffc",
+  "owner_name": "wxxl",
+  "owner_uid": "8ccc4b7f-cd5b-4412-a401-dafb5fb673d6",
+  "base_fp": "b10ebd60dc99",
+  "server_repo": "lixinyu-husn/cloud-open-04",
+  "envelope": "keys/K22-gen1.enc",
+  "cron": "21 */2 * * *",
+  "concurrency_group": "eternal-K22",
+  "triad_group": "T08",
+  "triad_role": "A",
+  "peers": [
+    "K23",
+    "K24",
+    "K49",
+    "K50"
+  ],
+  "credential_status": "active"
+}
