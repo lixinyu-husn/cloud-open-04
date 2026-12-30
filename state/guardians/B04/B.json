@@ -4,9 +4,9 @@
  "triad": "B04",
  "guardian_role": "B",
  "repo": "lixinyu-husn/cloud-open-04",
- "status": "alive",
+ "status": "stage_degraded",
  "source": "cloud",
- "at": "2026-12-30T01:04:27+00:00",
+ "at": "2026-12-30T01:57:51+00:00",
  "runner_os": "windows-latest",
  "triangle_size": 3,
  "guardians_per_project": 60,
@@ -54,22 +54,51 @@
   "A",
   "C"
  ],
+ "stage_health": {
+  "checked": 31,
+  "healthy": 23,
+  "dead": [
+   "CLOUD:always-on-a",
+   "CLOUD:always-on-b",
+   "CLOUD:immortality-umbrella",
+   "CLOUD:omni-blindspot-conquest-v47",
+   "CLOUD:omni-efficiency-swarm-1000",
+   "CLOUD:omni-swarm-1e8",
+   "CLOUD:wb-remote-healer",
+   "CLOUD:wish-video-immortal"
+  ],
+  "repaired": [
+   "CLOUD:omni-efficiency-swarm-1000",
+   "CLOUD:omni-swarm-1e8",
+   "CLOUD:wish-video-immortal",
+   null
+  ],
+  "stage_kinds": [
+   "DISCOVER",
+   "SCHEDULE",
+   "EXECUTE",
+   "CHECK",
+   "REPAIR",
+   "HEARTBEAT",
+   "ISOLATE"
+  ]
+ },
  "checks": [
   {
    "id": "CLOUD:always-on-a",
    "name": "AI 24x7 Cloud Loop A",
    "kind": "cloud_workflow",
    "repo": "lixinyu-husn/ai-24x7-cloud-loop",
-   "healthy": true,
-   "reason": ""
+   "healthy": false,
+   "reason": "last_run_failed:cancelled"
   },
   {
    "id": "CLOUD:always-on-b",
    "name": "AI 24x7 Cloud Loop B",
    "kind": "cloud_workflow",
    "repo": "lixinyu-husn/ai-24x7-cloud-loop",
-   "healthy": true,
-   "reason": ""
+   "healthy": false,
+   "reason": "last_run_failed:cancelled"
   },
   {
    "id": "CLOUD:always-on-c",
@@ -148,8 +177,8 @@
    "name": "AI 24x7 Omni Efficiency Swarm 1000 -> T+1h Fusion",
    "kind": "cloud_workflow",
    "repo": "lixinyu-husn/ai-24x7-cloud-loop",
-   "healthy": true,
-   "reason": ""
+   "healthy": false,
+   "reason": "last_run_failed:failure"
   },
   {
    "id": "CLOUD:omni-hourly-coupling",
@@ -172,8 +201,8 @@
    "name": "AI 24x7 Omni 100M Self-Iterating Projects (5m)",
    "kind": "cloud_workflow",
    "repo": "lixinyu-husn/ai-24x7-cloud-loop",
-   "healthy": true,
-   "reason": ""
+   "healthy": false,
+   "reason": "last_run_failed:failure"
   },
   {
    "id": "CLOUD:omni-web-video-sweep-v46",
@@ -220,8 +249,8 @@
    "name": "WB Remote Healer (10m, free-model, zero WB restart)",
    "kind": "cloud_workflow",
    "repo": "lixinyu-husn/ai-24x7-cloud-loop",
-   "healthy": true,
-   "reason": ""
+   "healthy": false,
+   "reason": "last_run_failed:failure"
   },
   {
    "id": "CLOUD:wb-triad-a",
@@ -260,8 +289,8 @@
    "name": "Wish Video Immortal Watchdog (15m)",
    "kind": "cloud_workflow",
    "repo": "lixinyu-husn/ai-24x7-cloud-loop",
-   "healthy": true,
-   "reason": ""
+   "healthy": false,
+   "reason": "last_run_failed:cancelled"
   },
   {
    "id": "CROSS:wb-token-cloud-probe",
@@ -307,10 +336,18 @@
  "repair_receipts": [
   {
    "type": "project",
+   "id": "CLOUD:always-on-a",
+   "result": "cooldown"
+  },
+  {
+   "type": "project",
+   "id": "CLOUD:always-on-b",
+   "result": "cooldown"
+  },
+  {
+   "type": "project",
    "id": "CLOUD:immortality-umbrella",
-   "result": "dispatched",
-   "workflow": "immortality-umbrella.yml",
-   "code": 204
+   "result": "cooldown"
   },
   {
    "type": "project",
@@ -318,6 +355,37 @@
    "result": "dispatch_failed",
    "workflow": "omni-blindspot-conquest-v47.yml",
    "code": 422
+  },
+  {
+   "type": "project",
+   "id": "CLOUD:omni-efficiency-swarm-1000",
+   "result": "dispatched",
+   "workflow": "omni-efficiency-swarm-1000.yml",
+   "code": 204
+  },
+  {
+   "type": "project",
+   "id": "CLOUD:omni-swarm-1e8",
+   "result": "dispatched",
+   "workflow": "omni-swarm-1e8.yml",
+   "code": 204
+  },
+  {
+   "type": "project",
+   "id": "CLOUD:wb-remote-healer",
+   "result": "cooldown"
+  },
+  {
+   "type": "project",
+   "id": "CLOUD:wish-video-immortal",
+   "result": "dispatched",
+   "workflow": "wish-video-immortal.yml",
+   "code": 204
+  },
+  {
+   "type": "triad_sibling",
+   "target": "A",
+   "result": "cooldown"
   },
   {
    "type": "triad_sibling",
@@ -333,55 +401,7 @@
   {
    "type": "cross_triangle",
    "from": "B04",
-   "target": "B03",
-   "result": "dispatch_failed",
-   "workflow_rebuilt": false,
-   "code": 404
-  },
-  {
-   "type": "cross_triangle",
-   "from": "B04",
-   "target": "B07",
-   "result": "dispatch_failed",
-   "workflow_rebuilt": false,
-   "code": 404
-  },
-  {
-   "type": "cross_triangle",
-   "from": "B04",
-   "target": "B12",
-   "result": "dispatch_failed",
-   "workflow_rebuilt": true,
-   "code": 404
-  },
-  {
-   "type": "cross_triangle",
-   "from": "B04",
-   "target": "B13",
-   "result": "dispatch_failed",
-   "workflow_rebuilt": true,
-   "code": 404
-  },
-  {
-   "type": "cross_triangle",
-   "from": "B04",
-   "target": "B16",
-   "result": "dispatch_failed",
-   "workflow_rebuilt": false,
-   "code": 404
-  },
-  {
-   "type": "cross_triangle",
-   "from": "B04",
-   "target": "B17",
-   "result": "dispatch_failed",
-   "workflow_rebuilt": false,
-   "code": 404
-  },
-  {
-   "type": "cross_triangle",
-   "from": "B04",
-   "target": "B19",
+   "target": "B11",
    "result": "dispatch_failed",
    "workflow_rebuilt": false,
    "code": 404
